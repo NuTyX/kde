@@ -1,5 +1,10 @@
 drwxr-xr-x	root/root	usr/share/doc/
 drwxr-xr-x	root/root	usr/share/doc/HTML/
+drwxr-xr-x	root/root	usr/share/doc/HTML/ar/
+drwxr-xr-x	root/root	usr/share/doc/HTML/ar/kcontrol/
+drwxr-xr-x	root/root	usr/share/doc/HTML/ar/kcontrol/bluedevil/
+-rw-r--r--	root/root	usr/share/doc/HTML/ar/kcontrol/bluedevil/index.cache.bz2
+-rw-r--r--	root/root	usr/share/doc/HTML/ar/kcontrol/bluedevil/index.docbook
 drwxr-xr-x	root/root	usr/share/doc/HTML/ca/
 drwxr-xr-x	root/root	usr/share/doc/HTML/ca/kcontrol/
 drwxr-xr-x	root/root	usr/share/doc/HTML/ca/kcontrol/bluedevil/
