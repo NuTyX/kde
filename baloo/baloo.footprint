@@ -9,14 +9,15 @@ drwxr-xr-x	root/root	usr/bin/
 -rwxr-xr-x	root/root	usr/bin/balooshow6
 drwxr-xr-x	root/root	usr/lib/
 lrwxrwxrwx	root/root	usr/lib/libKF6Baloo.so -> libKF6Baloo.so.6
-lrwxrwxrwx	root/root	usr/lib/libKF6Baloo.so.6 -> libKF6Baloo.so.6.31.0
--rwxr-xr-x	root/root	usr/lib/libKF6Baloo.so.6.31.0
-lrwxrwxrwx	root/root	usr/lib/libKF6BalooEngine.so.6 -> libKF6BalooEngine.so.6.31.0
--rwxr-xr-x	root/root	usr/lib/libKF6BalooEngine.so.6.31.0
+lrwxrwxrwx	root/root	usr/lib/libKF6Baloo.so.6 -> libKF6Baloo.so.6.32.0
+-rwxr-xr-x	root/root	usr/lib/libKF6Baloo.so.6.32.0
+lrwxrwxrwx	root/root	usr/lib/libKF6BalooEngine.so.6 -> libKF6BalooEngine.so.6.32.0
+-rwxr-xr-x	root/root	usr/lib/libKF6BalooEngine.so.6.32.0
 drwxr-xr-x	root/root	usr/lib/libexec/
 drwxr-xr-x	root/root	usr/lib/libexec/kf6/
 -rwxr-xr-x	root/root	usr/lib/libexec/kf6/baloo_file
 -rwxr-xr-x	root/root	usr/lib/libexec/kf6/baloo_file_extractor
+-rwxr-xr-x	root/root	usr/lib/libexec/kf6/baloo_idle_monitor
 drwxr-xr-x	root/root	usr/lib/qt6/
 drwxr-xr-x	root/root	usr/lib/qt6/plugins/
 drwxr-xr-x	root/root	usr/lib/qt6/plugins/kf6/
@@ -41,6 +42,7 @@ drwxr-xr-x	root/root	usr/lib/qt6/qml/org/kde/baloo/experimental/
 -rw-r--r--	root/root	usr/lib/qt6/qml/org/kde/baloo/qmldir
 drwxr-xr-x	root/root	usr/lib/systemd/
 drwxr-xr-x	root/root	usr/lib/systemd/user/
+-rw-r--r--	root/root	usr/lib/systemd/user/kde-baloo-idle-monitor.service
 -rw-r--r--	root/root	usr/lib/systemd/user/kde-baloo.service
 drwxr-xr-x	root/root	usr/share/
 drwxr-xr-x	root/root	usr/share/config.kcfg/
@@ -52,6 +54,9 @@ drwxr-xr-x	root/root	usr/share/dbus-1/interfaces/
 -rw-r--r--	root/root	usr/share/dbus-1/interfaces/org.kde.baloo.fileindexer.xml
 -rw-r--r--	root/root	usr/share/dbus-1/interfaces/org.kde.baloo.main.xml
 -rw-r--r--	root/root	usr/share/dbus-1/interfaces/org.kde.baloo.scheduler.xml
+drwxr-xr-x	root/root	usr/share/dbus-1/services/
+-rw-r--r--	root/root	usr/share/dbus-1/services/org.kde.baloo.service
+-rw-r--r--	root/root	usr/share/dbus-1/services/org.kde.baloo_idle_monitor.service
 drwxr-xr-x	root/root	usr/share/qlogging-categories6/
 -rw-r--r--	root/root	usr/share/qlogging-categories6/baloo.categories
 -rw-r--r--	root/root	usr/share/qlogging-categories6/baloo.renamecategories
