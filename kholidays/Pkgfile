@@ -9,12 +9,17 @@ contributors="Spiky"
 set=(kde6-frameworks)
 
 name=kholidays
-version=6.31.0
+version=6.32.0
 release=1
 
 makedepends=(qt6-base qt6-declarative qt6-tools
              extra-cmake-modules)
 
-source=(https://download.kde.org/stable/frameworks/${version%.*}/${name}-$version.tar.xz)
+source=(kholidays-6.32.0-flex_fixes-1.patch
+        https://download.kde.org/stable/frameworks/${version%.*}/${name}-$version.tar.xz)
 
+prepare() {
+  cd $name-$version
+  patch -Np1 -i ../kholidays-6.32.0-flex_fixes-1.patch
+}
 build=kde6
