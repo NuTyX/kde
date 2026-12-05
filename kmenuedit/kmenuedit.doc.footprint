@@ -1,5 +1,9 @@
 drwxr-xr-x	root/root	usr/share/doc/
 drwxr-xr-x	root/root	usr/share/doc/HTML/
+drwxr-xr-x	root/root	usr/share/doc/HTML/ar/
+drwxr-xr-x	root/root	usr/share/doc/HTML/ar/kmenuedit/
+-rw-r--r--	root/root	usr/share/doc/HTML/ar/kmenuedit/index.cache.bz2
+-rw-r--r--	root/root	usr/share/doc/HTML/ar/kmenuedit/index.docbook
 drwxr-xr-x	root/root	usr/share/doc/HTML/ca/
 drwxr-xr-x	root/root	usr/share/doc/HTML/ca/kmenuedit/
 -rw-r--r--	root/root	usr/share/doc/HTML/ca/kmenuedit/done.png
