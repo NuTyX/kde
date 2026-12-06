@@ -8,6 +8,7 @@ contributors="Spiky"
 
 name=gpsd
 version=3.27.5
+release=2
 
 makedepends=(tar asciidoc bluez docbook-xsl gtk3 libusb python qtbase scons
              python-gobject python-cairo)
